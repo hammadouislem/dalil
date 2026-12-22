@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+logs/
+
+# Large / regenerable artefacts (rebuild with the pipeline; raw data kept for reproducibility)
+data/processed/index/
+data/processed/documents.jsonl
+models/
+outputs/
+
+node_modules/
+frontend/dist/
+dist/

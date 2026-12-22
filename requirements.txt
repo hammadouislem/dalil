@@ -1,0 +1,12 @@
+# Core (data + retrieval) — runs locally (CPU) and on Colab
+requests>=2.32
+pandas>=2.2
+numpy>=1.26
+rank-bm25==0.2.2
+sentence-transformers>=3.0
+chromadb>=0.5
+
+# Dev
+pytest>=8.0
+
+# Training / serving (Colab GPU) are pinned in notebooks/ and backend/requirements.txt

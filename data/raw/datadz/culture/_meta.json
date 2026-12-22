@@ -1,0 +1,16 @@
+{
+  "slug": "culture",
+  "title": {
+    "ar": "التراث الثقافي الجزائري",
+    "en": "Algeria cultural heritage",
+    "fr": "Patrimoine culturel d'Algérie"
+  },
+  "licence": "donnees-publiques",
+  "source": "GeoAlgeria",
+  "source_url": "https://www.npmjs.com/package/@geoalgeria/culture",
+  "page": "https://www.data-dz.com/datasets/culture",
+  "updated": "2026-12-21T03:00:30.511195+00:00",
+  "files": [
+    "culture"
+  ]
+}

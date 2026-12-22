@@ -1,0 +1,238 @@
+{
+  "base+rag": {
+    "all": {
+      "lang_ok": 0.851,
+      "citation_ok": 0.008,
+      "faithfulness": 3.275,
+      "correctness": 2.882,
+      "false_refusal": 0.0,
+      "abstain_ok": 0.184,
+      "n": 168
+    },
+    "answerable": {
+      "lang_ok": 0.838,
+      "citation_ok": 0.008,
+      "faithfulness": 3.872,
+      "correctness": 3.462,
+      "false_refusal": 0.0,
+      "n": 130
+    },
+    "unanswerable": {
+      "lang_ok": 0.895,
+      "faithfulness": 1.333,
+      "correctness": 1.0,
+      "abstain_ok": 0.184,
+      "n": 38
+    },
+    "fr": {
+      "lang_ok": 0.9,
+      "citation_ok": 0.0,
+      "faithfulness": 3.615,
+      "correctness": 3.615,
+      "false_refusal": 0.0,
+      "abstain_ok": 0.0,
+      "n": 50
+    },
+    "en": {
+      "lang_ok": 0.958,
+      "citation_ok": 0.0,
+      "faithfulness": 3.684,
+      "correctness": 3.579,
+      "false_refusal": 0.0,
+      "abstain_ok": 0.25,
+      "n": 48
+    },
+    "ar": {
+      "lang_ok": 0.947,
+      "citation_ok": 0.0,
+      "faithfulness": 2.111,
+      "correctness": 1.889,
+      "false_refusal": 0.0,
+      "abstain_ok": 0.273,
+      "n": 38
+    },
+    "darija": {
+      "lang_ok": 0.5,
+      "citation_ok": 0.038,
+      "faithfulness": 3.1,
+      "correctness": 1.5,
+      "false_refusal": 0.0,
+      "abstain_ok": 0.167,
+      "n": 32
+    }
+  },
+  "base": {
+    "all": {
+      "lang_ok": 0.827,
+      "faithfulness": 3.84,
+      "correctness": 1.48,
+      "false_refusal": 0.338,
+      "abstain_ok": 0.368,
+      "n": 168
+    },
+    "answerable": {
+      "lang_ok": 0.815,
+      "faithfulness": 4.0,
+      "correctness": 1.211,
+      "false_refusal": 0.338,
+      "n": 130
+    },
+    "unanswerable": {
+      "lang_ok": 0.868,
+      "faithfulness": 3.333,
+      "correctness": 2.333,
+      "abstain_ok": 0.368,
+      "n": 38
+    },
+    "fr": {
+      "lang_ok": 0.9,
+      "faithfulness": 3.615,
+      "correctness": 1.0,
+      "false_refusal": 0.268,
+      "abstain_ok": 0.111,
+      "n": 50
+    },
+    "en": {
+      "lang_ok": 0.979,
+      "faithfulness": 3.316,
+      "correctness": 1.211,
+      "false_refusal": 0.583,
+      "abstain_ok": 0.667,
+      "n": 48
+    },
+    "ar": {
+      "lang_ok": 0.947,
+      "faithfulness": 5.0,
+      "correctness": 2.333,
+      "false_refusal": 0.407,
+      "abstain_ok": 0.455,
+      "n": 38
+    },
+    "darija": {
+      "lang_ok": 0.344,
+      "faithfulness": 4.111,
+      "correctness": 1.889,
+      "false_refusal": 0.038,
+      "abstain_ok": 0.0,
+      "n": 32
+    }
+  },
+  "lora+rag": {
+    "all": {
+      "lang_ok": 0.917,
+      "citation_ok": 0.785,
+      "faithfulness": 4.098,
+      "correctness": 3.608,
+      "false_refusal": 0.131,
+      "abstain_ok": 0.895,
+      "n": 168
+    },
+    "answerable": {
+      "lang_ok": 0.908,
+      "citation_ok": 0.785,
+      "faithfulness": 4.026,
+      "correctness": 3.487,
+      "false_refusal": 0.131,
+      "n": 130
+    },
+    "unanswerable": {
+      "lang_ok": 0.947,
+      "faithfulness": 4.333,
+      "correctness": 4.0,
+      "abstain_ok": 0.895,
+      "n": 38
+    },
+    "fr": {
+      "lang_ok": 0.9,
+      "citation_ok": 0.927,
+      "faithfulness": 4.231,
+      "correctness": 4.154,
+      "false_refusal": 0.073,
+      "abstain_ok": 1.0,
+      "n": 50
+    },
+    "en": {
+      "lang_ok": 1.0,
+      "citation_ok": 0.833,
+      "faithfulness": 4.316,
+      "correctness": 4.053,
+      "false_refusal": 0.056,
+      "abstain_ok": 0.833,
+      "n": 48
+    },
+    "ar": {
+      "lang_ok": 0.947,
+      "citation_ok": 0.741,
+      "faithfulness": 3.333,
+      "correctness": 3.333,
+      "false_refusal": 0.185,
+      "abstain_ok": 1.0,
+      "n": 38
+    },
+    "darija": {
+      "lang_ok": 0.781,
+      "citation_ok": 0.538,
+      "faithfulness": 4.2,
+      "correctness": 2.3,
+      "false_refusal": 0.269,
+      "abstain_ok": 0.667,
+      "n": 32
+    }
+  },
+  "lora": {
+    "all": {
+      "lang_ok": 0.97,
+      "faithfulness": 4.673,
+      "correctness": 1.898,
+      "false_refusal": 0.785,
+      "abstain_ok": 0.895,
+      "n": 168
+    },
+    "answerable": {
+      "lang_ok": 0.962,
+      "faithfulness": 4.892,
+      "correctness": 1.216,
+      "false_refusal": 0.785,
+      "n": 130
+    },
+    "unanswerable": {
+      "lang_ok": 1.0,
+      "faithfulness": 4.0,
+      "correctness": 4.0,
+      "abstain_ok": 0.895,
+      "n": 38
+    },
+    "fr": {
+      "lang_ok": 0.9,
+      "faithfulness": 5.0,
+      "correctness": 1.667,
+      "false_refusal": 0.659,
+      "abstain_ok": 0.889,
+      "n": 50
+    },
+    "en": {
+      "lang_ok": 1.0,
+      "faithfulness": 5.0,
+      "correctness": 2.053,
+      "false_refusal": 1.0,
+      "abstain_ok": 1.0,
+      "n": 48
+    },
+    "ar": {
+      "lang_ok": 1.0,
+      "faithfulness": 5.0,
+      "correctness": 2.333,
+      "false_refusal": 1.0,
+      "abstain_ok": 1.0,
+      "n": 38
+    },
+    "darija": {
+      "lang_ok": 1.0,
+      "faithfulness": 3.222,
+      "correctness": 1.444,
+      "false_refusal": 0.462,
+      "abstain_ok": 0.5,
+      "n": 32
+    }
+  }
+}

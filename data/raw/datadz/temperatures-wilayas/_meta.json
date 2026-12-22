@@ -1,0 +1,20 @@
+{
+  "slug": "temperatures-wilayas",
+  "title": {
+    "ar": "درجات الحرارة والحر حسب الولاية (منذ 1981)",
+    "en": "Temperatures and heat by wilaya (since 1981)",
+    "fr": "Températures et chaleur par wilaya (depuis 1981)"
+  },
+  "licence": "CC0-1.0",
+  "source": "NASA POWER (Prediction Of Worldwide Energy Resources)",
+  "source_url": "https://power.larc.nasa.gov/",
+  "page": "https://www.data-dz.com/datasets/temperatures-wilayas",
+  "updated": "2026-12-16T00:45:24.378525+00:00",
+  "files": [
+    "temperatures-annuelles",
+    "points-de-mesure",
+    "synthese-nationale",
+    "temperatures-journalieres",
+    "temperatures-mensuelles"
+  ]
+}

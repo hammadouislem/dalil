@@ -1,0 +1,18 @@
+{
+  "slug": "aviation",
+  "title": {
+    "ar": "مطارات الجزائر",
+    "en": "Algeria airports",
+    "fr": "Aéroports d'Algérie"
+  },
+  "licence": "donnees-publiques",
+  "source": "GeoAlgeria",
+  "source_url": "https://www.npmjs.com/package/@geoalgeria/aviation",
+  "page": "https://www.data-dz.com/datasets/aviation",
+  "updated": "2026-12-21T03:00:23.517294+00:00",
+  "files": [
+    "routes",
+    "airports",
+    "route-endpoints"
+  ]
+}

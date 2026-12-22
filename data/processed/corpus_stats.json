@@ -1,0 +1,34 @@
+{
+  "chunk_params": {
+    "max_words": 220,
+    "overlap_words": 40,
+    "min_words": 25
+  },
+  "n_documents": 3897,
+  "n_chunks": 9792,
+  "docs_by_source": {
+    "datadz": 2637,
+    "wikivoyage": 64,
+    "wikipedia": 620,
+    "heritage": 576
+  },
+  "chunks_by_source": {
+    "datadz": 2683,
+    "wikivoyage": 457,
+    "wikipedia": 5850,
+    "heritage": 802
+  },
+  "chunks_by_lang": {
+    "fr": 6554,
+    "en": 1092,
+    "ar": 2146
+  },
+  "chunks_with_wilaya": 9510,
+  "chunks_with_coords": 7553,
+  "wilayas_covered": 69,
+  "words_per_chunk": {
+    "p50": 75,
+    "p95": 215,
+    "max": 260
+  }
+}

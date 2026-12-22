@@ -1,0 +1,20 @@
+{
+  "slug": "tourisme",
+  "title": {
+    "ar": "السياحة في الجزائر",
+    "en": "Algeria tourism",
+    "fr": "Tourisme en Algérie"
+  },
+  "licence": "ODbL-1.0",
+  "source": "GeoAlgeria",
+  "source_url": "https://www.npmjs.com/package/@geoalgeria/tourisme",
+  "page": "https://www.data-dz.com/datasets/tourisme",
+  "updated": "2026-12-21T03:01:18.974887+00:00",
+  "files": [
+    "lodging",
+    "attractions",
+    "historic",
+    "parks",
+    "thermal-springs"
+  ]
+}

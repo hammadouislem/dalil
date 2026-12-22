@@ -1,0 +1,16 @@
+{
+  "slug": "plages",
+  "title": {
+    "ar": "الشواطئ",
+    "en": "Beaches",
+    "fr": "Plages"
+  },
+  "licence": "ODbL-1.0",
+  "source": "OpenStreetMap",
+  "source_url": "https://www.openstreetmap.org",
+  "page": "https://www.data-dz.com/datasets/plages",
+  "updated": "2026-11-26T15:11:47.568461+00:00",
+  "files": [
+    "beaches"
+  ]
+}

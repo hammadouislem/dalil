@@ -1,0 +1,16 @@
+{
+  "slug": "ferroviaire",
+  "title": {
+    "ar": "محطات السكك الحديدية والنقل الجزائرية",
+    "en": "Algeria railway & transit stations",
+    "fr": "Gares ferroviaires et de transit d'Algérie"
+  },
+  "licence": "ODbL-1.0",
+  "source": "GeoAlgeria",
+  "source_url": "https://www.npmjs.com/package/@geoalgeria/ferroviaire",
+  "page": "https://www.data-dz.com/datasets/ferroviaire",
+  "updated": "2026-12-21T03:00:42.253101+00:00",
+  "files": [
+    "stations"
+  ]
+}

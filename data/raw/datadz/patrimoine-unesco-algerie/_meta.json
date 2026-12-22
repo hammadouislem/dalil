@@ -1,0 +1,17 @@
+{
+  "slug": "patrimoine-unesco-algerie",
+  "title": {
+    "ar": "تراث الجزائر المسجَّل لدى اليونسكو",
+    "en": "Algeria's UNESCO heritage",
+    "fr": "Patrimoine de l'Algérie à l'UNESCO"
+  },
+  "licence": "CC-BY-4.0",
+  "source": "UNESCO Institute for Statistics",
+  "source_url": "https://ich.unesco.org/en/state/algeria-DZ?info=elements-on-the-lists",
+  "page": "https://www.data-dz.com/datasets/patrimoine-unesco-algerie",
+  "updated": "2026-12-04T15:43:51.798189+00:00",
+  "files": [
+    "inscriptions-unesco",
+    "lieux-unesco"
+  ]
+}
